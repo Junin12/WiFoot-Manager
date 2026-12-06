@@ -1,0 +1,40 @@
+{
+  "packageId": "br.com.wiapps.wifoot",
+  "host": "wiapps.com.br",
+  "name": "WiFoot Manager",
+  "launcherName": "WiFoot",
+  "display": "standalone",
+  "orientation": "default",
+  "themeColor": "#1f8a4c",
+  "themeColorDark": "#1f8a4c",
+  "navigationColor": "#03130c",
+  "navigationColorDark": "#03130c",
+  "navigationDividerColor": "#03130c",
+  "navigationDividerColorDark": "#03130c",
+  "backgroundColor": "#03130c",
+  "enableNotifications": false,
+  "startUrl": "/wifoot-manager/",
+  "iconUrl": "https://wiapps.com.br/wifoot-manager/icon-512.png",
+  "maskableIconUrl": "https://wiapps.com.br/wifoot-manager/icon-maskable-512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "android"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://wiapps.com.br/wifoot-manager/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://wiapps.com.br/wifoot-manager/",
+  "minSdkVersion": 21,
+  "orientationLock": false
+}
