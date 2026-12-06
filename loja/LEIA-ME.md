@@ -89,3 +89,6 @@ Observação: o jogo tem investimentos e compra de clubes com dinheiro fictício
 - [ ] `assetlinks.json` publicado com a impressão digital SHA-256 da chave de assinatura do Play.
 - [ ] Teste fechado com pelo menos 12 testadores por 14 dias (contas pessoais novas).
 - [ ] Revisão jurídica opcional sobre a semelhança de cores e iniciais com clubes reais antes de monetizar.
+
+## App Android (TWA)
+O passo a passo para virar app da Play está em [twa/TWA.md](twa/TWA.md).

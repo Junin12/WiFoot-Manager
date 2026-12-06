@@ -1,17 +1,25 @@
 {
+  "id": "./",
   "name": "WiFoot Manager",
   "short_name": "WiFoot",
-  "description": "Jogo de técnico de futebol no estilo Brasfoot.",
+  "description": "Jogo de técnico de futebol: seja treinador ou craque e escreva sua história.",
   "lang": "pt-BR",
+  "dir": "ltr",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
   "background_color": "#03130c",
   "theme_color": "#1f8a4c",
+  "categories": ["games", "sports"],
   "icons": [
-    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
-    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
     {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "screenshots": [
+    {"src": "capturas/tela-1-inicio.webp", "sizes": "540x1080", "type": "image/webp", "form_factor": "narrow", "label": "Escolha o seu clube"},
+    {"src": "capturas/tela-4-partida.webp", "sizes": "540x1080", "type": "image/webp", "form_factor": "narrow", "label": "Partida ao vivo"},
+    {"src": "capturas/tela-6-carreira.webp", "sizes": "540x1080", "type": "image/webp", "form_factor": "narrow", "label": "Modo Carreira"}
   ]
 }
